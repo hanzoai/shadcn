@@ -67,8 +67,8 @@ catalogs:
       specifier: ^4.19.0
       version: 4.23.0
     tailwind-merge:
-      specifier: ^3.7.0
-      version: 3.7.1
+      specifier: ^3.7.2
+      version: 3.7.3
     tailwindcss:
       specifier: ^4.3.3
       version: 4.3.5
@@ -191,7 +191,7 @@ importers:
         version: 4.23.0
       tailwind-merge:
         specifier: 'catalog:'
-        version: 3.7.1
+        version: 3.7.3
       tw-animate-css:
         specifier: 'catalog:'
         version: 1.4.0
@@ -3496,8 +3496,8 @@ packages:
   swap-case@1.1.2:
     resolution: {integrity: sha512-BAmWG6/bx8syfc6qXPprof3Mn5vQgf5dwdUNJhsNqU9WdPt5P+ES/wQ5bxfijy8zwZgZZHslC3iAsxsuQMCzJQ==}
 
-  tailwind-merge@3.7.1:
-    resolution: {integrity: sha512-v7y4BV4FUlO8exj/4M5UXKeoowDiuugVUg3tkMNIyOUCOHy5xp8+5aWQeXCtZ2491sUV1YPsVeM9EveZ6/xuZQ==}
+  tailwind-merge@3.7.3:
+    resolution: {integrity: sha512-mso1nJGehpi+6B8vjy21KqSBRiH07O2gTohSaf7TjbNTYRtT8CHqKJ+6IykDEhfE8e1UpKX7Cx5WjL3QI7jbrQ==}
 
   tailwindcss@4.3.5:
     resolution: {integrity: sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==}
@@ -6998,7 +6998,7 @@ snapshots:
       lower-case: 1.1.4
       upper-case: 1.1.3
 
-  tailwind-merge@3.7.1: {}
+  tailwind-merge@3.7.3: {}
 
   tailwindcss@4.3.5: {}
 
