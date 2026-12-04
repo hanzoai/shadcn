@@ -97,7 +97,7 @@ catalog:
   '@fontsource-variable/outfit': '^5.2.8'
   '@react-router/dev': '^7.15.1'
   '@react-router/node': '^7.15.1'
-  '@react-router/serve': '^7.15.1'
+  '@react-router/serve': '^8.5.3'
   '@remixicon/react': '^4.9.0'
   '@tailwindcss/vite': '^4.3.0'
   '@turbo/gen': '^2.8.1'
