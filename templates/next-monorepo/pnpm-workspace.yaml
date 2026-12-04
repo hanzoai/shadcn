@@ -105,7 +105,7 @@ catalog:
   '@typescript-eslint/eslint-plugin': '^8.70.0'
   '@typescript-eslint/parser': '^8.70.0'
   'eslint': '^10.9.1'
-  'eslint-config-prettier': '^10.1.8'
+  'eslint-config-prettier': '^10.1.9'
   'eslint-plugin-only-warn': '^1.1.0'
   'eslint-plugin-react': '^7.37.5'
   'eslint-plugin-react-hooks': '^7.1.1'
