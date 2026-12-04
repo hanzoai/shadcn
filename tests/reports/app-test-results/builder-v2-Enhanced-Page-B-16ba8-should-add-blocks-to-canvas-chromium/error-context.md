@@ -8011,7 +8011,7 @@
                   - /url: https://x.com/hanzoai
               - listitem [ref=e799]:
                 - link "Discord" [ref=e800] [cursor=pointer]:
-                  - /url: https://discord.gg/hanzo
+                  - /url: https://discord.gg/XthHQQj
               - listitem [ref=e801]:
                 - link "Changelog" [ref=e802] [cursor=pointer]:
                   - /url: /docs/changelog
