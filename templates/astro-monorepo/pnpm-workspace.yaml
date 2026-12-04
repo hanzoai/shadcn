@@ -112,7 +112,7 @@ catalog:
   'react': '19.3.0'
   'react-dom': '19.2.8'
   'tailwindcss': '^4.3.3'
-  'turbo': '^2.10.12'
+  'turbo': '^2.11.13'
   'typescript': '7.0.2'
   'typescript-eslint': '^8.68.0'
   'zod': '^4.5.2'
