@@ -64,8 +64,8 @@ catalogs:
       specifier: ^0.4.6
       version: 0.4.6
     prettier:
-      specifier: ^3.9.6
-      version: 3.10.1
+      specifier: ^3.10.3
+      version: 3.10.3
     prettier-plugin-tailwindcss:
       specifier: ^0.8.1
       version: 0.8.1
@@ -103,10 +103,10 @@ importers:
         version: link:packages/typescript-config
       prettier:
         specifier: 'catalog:'
-        version: 3.10.1
+        version: 3.10.3
       prettier-plugin-tailwindcss:
         specifier: 'catalog:'
-        version: 0.8.1(prettier@3.10.1)
+        version: 0.8.1(prettier@3.10.3)
       turbo:
         specifier: 'catalog:'
         version: 2.11.13
@@ -2148,8 +2148,8 @@ packages:
       prettier-plugin-svelte:
         optional: true
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -4274,11 +4274,11 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier-plugin-tailwindcss@0.8.1(prettier@3.10.1):
+  prettier-plugin-tailwindcss@0.8.1(prettier@3.10.3):
     dependencies:
-      prettier: 3.10.1
+      prettier: 3.10.3
 
-  prettier@3.10.1: {}
+  prettier@3.10.3: {}
 
   prop-types@15.8.1:
     dependencies:
