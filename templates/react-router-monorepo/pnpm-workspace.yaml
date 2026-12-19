@@ -100,7 +100,7 @@ catalog:
   '@react-router/serve': '^7.15.1'
   '@remixicon/react': '^4.9.0'
   '@tailwindcss/vite': '^4.3.0'
-  '@turbo/gen': '^2.8.1'
+  '@turbo/gen': '^2.11.16'
   '@types/node': '26.6.6'
   '@types/react': '19.3.3'
   '@types/react-dom': '19.2.5'
